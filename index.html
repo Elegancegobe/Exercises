@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegcode Software Solutions | Website & UI/UX Designer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="header-inner"></div>
+
+        <div class=" brand-group">
+            <img src="image/profile.jpg" alt="Ojobo Jerry Akor - Founder of Elegcode " class="profile" loading="lazy" />
+            <span class="brand-name">Elegcode</span>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="toggle navigation menu">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <div class="header-right" id="headerRight">
+            <div class="search-wrapper">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search..." class="search-input" />
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About Me</a></li>
+                    <li><a href="#service">Services</a></li>
+                    <li><a href="#work">Work</a></li>
+                    <li><a href="#contact">Contacts</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting">Hello! Welcome to my portfolio.</p>
+                <h1>I'm<span class="highlight">Ojobo Jerry Akor</span></h1>
+                <p class="hero-subtile">Front-End Developer &amp; UI/UX Desiger</p>
+                <p class="hero-desc">
+                    I enjoy creating modern, responsive, and user-friendly website that provide great user experiences.
+                </p>
+                <div class="hero-actions">
+                    <a href="#work" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="image/profile.jpg" alt="Ojobo Jerry Akor" class="hero-pic" />
+            </div>
+
+            <section id="about" class="section about-section">
+                <div class="container">
+                    <h2 class="section-title">About Me</h2>
+                    <div class="about-content">
+                        <div class="about-text">
+                            <p>I'm Ojobo Jerry Akor, a passionate and aspiring Front-End Developer
+                                and UI/UX Designer. I enjoy creating modern, responsive, and
+                                user-friendly websites that provide great user experiences.</p>
+                            <p> I'm steadily building my skills in HTML, CSS, JavaScript, and UI/UX
+                                Design while continuously learning new technologies and best practices.
+                                Through <a href="#elegcode" class="text-link">Elegcode</a>, I aim to develop
+                                Creative, Functional, and Impactful Digital Solutions that solve
+                                real-world problems.</p>
+                        </div>
+                        <div class="about-stats">
+                            <div class="stat"><span class="stat-number">3+</span><span
+                                    class="stat-label">Projects</span></div>
+                            <div class="stat"><span class="stat-number">2</span><span
+                                    class="stat-label">Technologies</span></div>
+                            <div class="stat"><span class="stat-number">100%</span><span
+                                    class="stat-label">Dedication</span></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="service" class="section services-section">
+                <div class="container">
+                    <h2 class="section-title">Services</h2>
+                    <div class="services-grid">
+                        <div class="service-card"><i class="fas fa-code"></i><span>Website Development</span></div>
+                        <div class="service-card"><i class="fas fa-laptop-code"></i><span>Full Stack Development</span>
+                        </div>
+                        <div class="service-card"><i class="fas fa-paint-brush"></i><span>Graphics Designer</span></div>
+                        <div class="service-card"><i class="fas fa-mobile-alt"></i><span>Mobile Applications</span>
+                        </div>
+                        <div class="service-card"><i class="fas fa-bolt"></i><span>Electrical Maintenance</span>
+                        </div>
+                        <div class="service-card"><i class="fas fa-home"></i><span>House Agents / Properties Sale</span>
+                        </div>
+                        <div class="service-card"><i class="fas fa-image"></i><span>Framing / Brand Design
+                                DESIGN</span></div>
+                        <div class="service-card"><i class="fas fa-tags"></i><span>Sticker / Banner Printing</span>
+                        </div>
+                        <div class="service-card"><i class="fas fa-paint-roller"></i><span>Interior / Paintig Designs
+                            </span></div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="work" class="section work-section">
+                <div class="container">
+                    <h2 class="section-title">Work</h2>
+                    <div class="projects-grid">
+                        <div class="project-card"><span>Project 1</span></div>
+                        <div class="project-card"><span>Project 2</span></div>
+                        <div class="project-card"><span>Project 3</span></div>
+                        <div class="project-card"><span>Project 4</span></div>
+                        <div class="project-card"><span>Project 5</span></div>
+                        <div class="project-card"><span>Project 6</span></div>
+                        <div class="project-card"><span>Project 7</span></div>
+                        <div class="project-card"><span>Project 8</span></div>
+                        <div class="project-card"><span>Project 9</span></div>
+                    </div>
+                </div>
+
+            </section>
+
+            <section id="contact" class="section contact-section">
+                <div class="container">
+                    <h2 class="section-title">Contact Us</h2>
+                    <form class="contact-form">
+                        <div class="form-row">
+                            <input type="text" placeholder="Your Name" required />
+                            <input type="text" placeholder="Your Email" required />
+                        </div>
+                        <div class="form-row">
+                            <input type="tel" placeholder="Phone Number" required />
+                            <textarea placeholder="Send Your Message..." rows="5" required></textarea>
+                            <button type="submit" class="btn-primary btn-submit"> Send <i
+                                    class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </section>
+
+            <section id="social-media" class="social-section">
+                <div class="container">
+                    <div class="social-links">
+                        <a href="https://facebook.com/profile" target="_blank" aria-label="Facebook"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com/profile" target="_blank" aria-label="Instagram"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://linkedin.com/profile" target="_blank" aria-label="Linkedin"><i
+                                class="fab fa-linkedin-in"></i></a>
+                        <a href="https://tiktok.com/profile" target="_blank" aria-label="Tiktok"><i
+                                class="fab fa-tiktok"></i></a>
+                        <a href="https://youtube.com/profile" target="_blank" aria-label="Youtube"><i
+                                class="fab fa-youtube"></i></a>
+                        <a href="https://telegram.com/profile" target="_blank" aria-label="Telegram"><i
+                                class="fab fa-telegram"></i></a>
+                        <a href="https://github.com/profile" target="_blank" aria-label="GitHub"><i
+                                class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="site-footer">
+                <div class="container">
+                    <p>&copy; 2023 Elegcode. All Rights Reserved. Developed By <a href="https://www.elegcode.com"
+                            target="_blank">Elegcode</a></p>
+                </div>
+            </footer>
+            <script src="script.js"></script>
+</body>
+
+</html>
